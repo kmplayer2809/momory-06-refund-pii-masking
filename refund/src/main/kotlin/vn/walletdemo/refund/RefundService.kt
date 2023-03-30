@@ -1,0 +1,46 @@
+package vn.walletdemo.refund
+
+import com.typesafe.config.ConfigFactory
+import org.slf4j.LoggerFactory
+import vn.walletdemo.notify.Notifier
+import java.time.Instant
+
+data class RefundRequest(
+    val id: String,
+    val walletId: String,
+    val transactionId: String,
+    val amountVnd: Long,
+    val paidAt: Instant,
+    val reason: String,
+    val customerPhone: String,
+)
+
+interface RefundStore {
+    fun approvedToday(walletId: String): Int
+    fun save(request: RefundRequest, status: String)
+}
+
+/** Nhận yêu cầu hoàn tiền: duyệt tự động nếu chính sách cho phép, còn lại đưa vào hàng đợi CSKH. */
+class RefundService(
+    private val store: RefundStore,
+    private val notifier: Notifier,
+    private val queue: ManualReviewQueue,
+    private val policy: AutoApprovePolicy = AutoApprovePolicy(ConfigFactory.load()),
+) {
+    private val log = LoggerFactory.getLogger(RefundService::class.java)
+
+    fun submit(request: RefundRequest): String {
+        log.info("nhận yêu cầu hoàn tiền {}", request)
+        val status = when (val d = policy.decide(request, store.approvedToday(request.walletId))) {
+            Decision.Auto -> "approved"
+            is Decision.Manual -> {
+                log.info("yêu cầu {} chuyển duyệt tay: {}", request.id, d.reason)
+                queue.push(request)
+                "manual_review"
+            }
+        }
+        store.save(request, status)
+        notifier.refundStatus(request.walletId, request.id, status)
+        return status
+    }
+}
