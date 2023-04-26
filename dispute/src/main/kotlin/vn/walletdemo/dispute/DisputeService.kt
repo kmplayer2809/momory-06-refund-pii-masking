@@ -26,3 +26,7 @@ class DisputeService(private val notifier: Notifier, private val evidenceDeadlin
     private fun overDeadline(case: DisputeCase, now: Instant): Boolean =
         Duration.between(case.openedAt, now).toDays() >= evidenceDeadlineDays
 }
+
+
+// == ghi chú thay đổi ==
+// - Đổi hạn nộp bằng chứng sang kiểu Long
