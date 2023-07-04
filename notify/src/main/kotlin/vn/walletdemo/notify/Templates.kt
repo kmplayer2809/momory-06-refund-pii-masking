@@ -12,3 +12,7 @@ object Templates {
     fun dispute(caseId: String, deadlineDays: Long): Pair<String, String> =
         "Đã mở tranh chấp" to "Hồ sơ $caseId đã mở. Vui lòng nộp bằng chứng trong $deadlineDays ngày."
 }
+
+
+// == ghi chú thay đổi ==
+// - Sửa câu chữ thông báo hoàn tiền
