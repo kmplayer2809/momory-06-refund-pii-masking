@@ -30,7 +30,7 @@ class RefundService(
     private val log = LoggerFactory.getLogger(RefundService::class.java)
 
     fun submit(request: RefundRequest): String {
-        log.info("nhận yêu cầu hoàn tiền {}", request)
+        log.info("nhận yêu cầu hoàn tiền {} của ví {}", request.id, request.walletId) // không log SĐT khách
         val status = when (val d = policy.decide(request, store.approvedToday(request.walletId))) {
             Decision.Auto -> "approved"
             is Decision.Manual -> {
