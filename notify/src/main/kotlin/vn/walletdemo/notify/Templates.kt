@@ -16,3 +16,4 @@ object Templates {
 
 // == ghi chú thay đổi ==
 // - Sửa câu chữ thông báo hoàn tiền
+// - Không dừng cả lượt khi một kênh lỗi
