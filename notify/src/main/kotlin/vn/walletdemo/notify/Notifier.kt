@@ -28,3 +28,7 @@ class Notifier(private val channels: List<Channel>) {
         }
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kênh email
