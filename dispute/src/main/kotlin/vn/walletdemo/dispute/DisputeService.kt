@@ -18,6 +18,9 @@ class DisputeService(private val notifier: Notifier, private val evidenceDeadlin
         return case.copy(evidence = case.evidence + fileId)
     }
 
+    fun expire(case: DisputeCase, now: Instant = Instant.now()): DisputeCase =
+        if (case.status == DisputeStatus.WAITING_EVIDENCE && overDeadline(case, now)) case.copy(status = DisputeStatus.EXPIRED) else case
+
     fun startReview(case: DisputeCase): DisputeCase = case.copy(status = DisputeStatus.IN_REVIEW)
 
     fun resolve(case: DisputeCase, customerWins: Boolean): DisputeCase =
