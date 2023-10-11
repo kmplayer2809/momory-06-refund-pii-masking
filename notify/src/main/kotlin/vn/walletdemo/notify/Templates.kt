@@ -18,3 +18,4 @@ object Templates {
 // - Sửa câu chữ thông báo hoàn tiền
 // - Không dừng cả lượt khi một kênh lỗi
 // - Thêm mẫu thông báo tranh chấp
+// - Sửa câu chữ thông báo hoàn tiền
