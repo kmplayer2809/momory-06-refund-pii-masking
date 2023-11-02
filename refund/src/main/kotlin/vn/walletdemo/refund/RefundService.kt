@@ -50,3 +50,4 @@ class RefundService(
 // - Log lý do chuyển duyệt tay
 // - Log lý do chuyển duyệt tay
 // - Thêm test cho chính sách duyệt tự động
+// - Refactor RefundService nhận ManualReviewQueue
