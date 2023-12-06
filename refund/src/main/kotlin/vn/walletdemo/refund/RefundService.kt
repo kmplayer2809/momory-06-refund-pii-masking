@@ -51,3 +51,4 @@ class RefundService(
 // - Log lý do chuyển duyệt tay
 // - Thêm test cho chính sách duyệt tự động
 // - Refactor RefundService nhận ManualReviewQueue
+// - Chặn hoàn tự động cho giao dịch quá 30 ngày
