@@ -17,3 +17,7 @@ data class DisputeCase(
     val closed: Boolean
         get() = status in setOf(DisputeStatus.RESOLVED_CUSTOMER, DisputeStatus.RESOLVED_MERCHANT, DisputeStatus.EXPIRED)
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm trạng thái hồ sơ quá hạn
