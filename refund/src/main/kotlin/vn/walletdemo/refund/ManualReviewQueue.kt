@@ -27,3 +27,4 @@ class ManualReviewQueue(private val slaHours: Long = 24) {
 
 // == ghi chú thay đổi ==
 // - Chặn hoàn tự động cho giao dịch quá 30 ngày
+// - Sửa thông báo lỗi khi thiếu cấu hình
