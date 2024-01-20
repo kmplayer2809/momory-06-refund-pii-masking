@@ -29,3 +29,4 @@ class ManualReviewQueue(private val slaHours: Long = 24) {
 // - Chặn hoàn tự động cho giao dịch quá 30 ngày
 // - Sửa thông báo lỗi khi thiếu cấu hình
 // - Chặn hoàn tự động cho giao dịch quá 30 ngày
+// - Thêm SLA cho hàng đợi duyệt tay
