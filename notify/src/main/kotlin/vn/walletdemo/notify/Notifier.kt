@@ -33,3 +33,4 @@ class Notifier(private val channels: List<Channel>) {
 // == ghi chú thay đổi ==
 // - Thêm kênh email
 // - Thêm mẫu thông báo tranh chấp
+// - Không dừng cả lượt khi một kênh lỗi
