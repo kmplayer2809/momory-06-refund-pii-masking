@@ -20,3 +20,4 @@ object Templates {
 // - Thêm mẫu thông báo tranh chấp
 // - Sửa câu chữ thông báo hoàn tiền
 // - Thêm mẫu thông báo tranh chấp
+// - Không dừng cả lượt khi một kênh lỗi
