@@ -38,3 +38,4 @@ class DisputeService(private val notifier: Notifier, private val evidenceDeadlin
 // - Kiểm tra hạn nộp bằng chứng
 // - Chặn nộp bằng chứng khi đang phân xử
 // - Thêm thuộc tính closed cho hồ sơ
+// - Thêm thuộc tính closed cho hồ sơ
