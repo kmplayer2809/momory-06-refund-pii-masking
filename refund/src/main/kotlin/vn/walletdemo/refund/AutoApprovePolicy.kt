@@ -27,3 +27,4 @@ sealed interface Decision {
 // == ghi chú thay đổi ==
 // - Đếm lượt hoàn tự động theo ví
 // - Đếm lượt hoàn tự động theo ví
+// - Thêm test cho chính sách duyệt tự động
