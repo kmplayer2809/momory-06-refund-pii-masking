@@ -34,3 +34,7 @@ class AutoApprovePolicyTest {
         assertIs<Decision.Manual>(policy.decide(request(100_000, old), approvedToday = 0, now = now))
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm test cho chính sách duyệt tự động
