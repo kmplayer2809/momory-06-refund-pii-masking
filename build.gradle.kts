@@ -35,3 +35,7 @@ project(":dispute") {
         "implementation"(project(":notify"))
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Bật JUnit Platform cho mọi module
