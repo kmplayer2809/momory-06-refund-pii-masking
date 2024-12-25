@@ -38,3 +38,4 @@ class AutoApprovePolicyTest {
 
 // == ghi chú thay đổi ==
 // - Thêm test cho chính sách duyệt tự động
+// - Chặn hoàn tự động cho giao dịch quá 30 ngày
