@@ -40,3 +40,4 @@ project(":dispute") {
 // == ghi chú thay đổi ==
 // - Bật JUnit Platform cho mọi module
 // - Nâng Kotlin lên 1.9
+// - Nâng Kotlin lên 1.9
