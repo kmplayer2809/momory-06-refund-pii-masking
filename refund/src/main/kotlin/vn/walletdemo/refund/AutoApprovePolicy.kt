@@ -30,3 +30,4 @@ sealed interface Decision {
 // - Thêm test cho chính sách duyệt tự động
 // - Chặn hoàn tự động cho giao dịch quá 30 ngày
 // - Chặn hoàn tự động cho giao dịch quá 30 ngày
+// - Log lý do chuyển duyệt tay
